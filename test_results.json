@@ -1,0 +1,37 @@
+{
+  "total_tests": 7,
+  "passed": 7,
+  "failed": 0,
+  "warnings": 1,
+  "test_results": {
+    "Model Files": true,
+    "Imports": true,
+    "Fast-Path Extraction": true,
+    "Model Loading": true,
+    "ML Model Inference": true,
+    "Full Pipeline": true,
+    "JSON Validation": true
+  },
+  "details": {
+    "passed": [
+      "Model files exist",
+      "Import inference module",
+      "Import HTMLExtractor and functions",
+      "Import config module",
+      "Fast-path extraction (method: meta_tags)",
+      "Model path exists",
+      "ML model inference",
+      "Result JSON structure",
+      "Full pipeline success rate",
+      "Full pipeline extraction",
+      "JSON serialization",
+      "JSON parsing",
+      "JSON structure validation",
+      "JSON has _meta field"
+    ],
+    "failed": [],
+    "warnings": [
+      "Model loading: Will be tested during inference (lazy loading)"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+# =============================================================================
+# HTML Extractor - Requirements
+# =============================================================================
+# Core architecture: Qwen2.5-0.5B-Instruct with Unsloth + LoRA
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Core ML Libraries
+# -----------------------------------------------------------------------------
+torch>=2.1.0
+transformers>=4.44.0
+datasets>=2.14.0
+accelerate>=0.25.0
+
+# -----------------------------------------------------------------------------
+# Efficient Training (Unsloth)
+# -----------------------------------------------------------------------------
+# Note: Unsloth works best on Linux. On Windows, use WSL or Modal.com
+# pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+peft>=0.7.0
+trl>=0.7.0
+bitsandbytes>=0.41.0
+
+# -----------------------------------------------------------------------------
+# HTML Processing
+# -----------------------------------------------------------------------------
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+markdownify>=0.11.0
+feedparser>=6.0.0
+
+# -----------------------------------------------------------------------------
+# Data Validation
+# -----------------------------------------------------------------------------
+pydantic>=2.0.0
+
+# -----------------------------------------------------------------------------
+# Utilities
+# -----------------------------------------------------------------------------
+tqdm>=4.66.0
+requests>=2.31.0
+
+# -----------------------------------------------------------------------------
+# Optional: ONNX Export (for production deployment)
+# -----------------------------------------------------------------------------
+# onnx>=1.15.0
+# onnxruntime>=1.16.0
+
+# -----------------------------------------------------------------------------
+# Optional: Flash Attention (Linux only, speeds up training)
+# -----------------------------------------------------------------------------
+# pip install flash-attn --no-build-isolation
+
+# =============================================================================
+# Installation Notes:
+# =============================================================================
+#
+# 1. CUDA (Recommended):
+#    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# 2. Unsloth (Linux/WSL):
+#    pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+#
+# 3. For Windows users:
+#    - Use Modal.com for training (recommended)
+#    - Or use WSL for local training
+#    - Inference works on Windows without Unsloth
+#
+# 4. Verify CUDA:
+#    python -c "import torch; print(f'CUDA: {torch.cuda.is_available()}')"
+#
+# =============================================================================
